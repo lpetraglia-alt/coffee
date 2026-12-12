@@ -3,7 +3,7 @@ Name:        Logan Petraglia
 CS230:       Section 5
 Data:        Manhattan coffee shop inspections (NYC DOHMH Restaurant Inspection
              Results, NYC Open Data), saved as man.csv
-URL:         <add your Streamlit Community Cloud link here>
+URL:         https://coffee-ydpfsx8qip9qyn33zejqci.streamlit.app/
 
 Description:
 This app helps a Manhattan office worker decide where to buy coffee before
@@ -16,7 +16,7 @@ LLM(s) used: Claude (Anthropic) <add any others you used>
 References:  Streamlit docs (docs.streamlit.io), PyDeck docs (deckgl.readthedocs.io),
              Matplotlib docs (matplotlib.org), NYC DOHMH inspection grading guide
 """
-DATA_FILE = "man.csv"
+
 import csv
 import math
 import os
@@ -463,7 +463,7 @@ def main():
     try:
         df = load_data(DATA_FILE)
     except FileNotFoundError:
-        st.error(f"Could not find {DATA_FILE}. Put it in the same folder as app.py.")
+        st.error(f"Could not find {DATA_FILE}. Put it in the same folder as final.py.")
         st.stop()
 
     st.title("☕ Manhattan Coffee Shop Inspections")
